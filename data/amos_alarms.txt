@@ -1,0 +1,14 @@
+RBS001 | CRITICAL | Cell Down
+RBS002 | MAJOR | VSWR High
+RBS003 | MINOR | Synchronization Fault
+RBS004 | MAJOR | SCTP Link Failure
+RBS005 | CRITICAL | Radio Unit Failure
+RBS006 | WARNING | High Temperature
+RBS007 | MAJOR | Optical Link Failure
+RBS008 | MINOR | GPS Signal Loss
+
+RBS009 | CRITICAL | Cell Down
+RBS009 | MAJOR | Optical Link Failure
+RBS009 | MAJOR | Radio Unit Communication Failure
+RBS010 | CRITICAL | Cell Down
+RBS010 | MAJOR | SCTP Link Failure
